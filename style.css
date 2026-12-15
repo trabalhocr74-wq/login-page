@@ -91,6 +91,7 @@ h1 {
     color: #ffffff;
     border-radius: 8px;
     font-size: 16px;
+    transition: 0.3s ease;
 }
 
 .divisao {
@@ -121,6 +122,7 @@ h1 {
     border-radius: 10px;
     border: none;
     border: 1px solid #949494;
+    transition: 0.3s ease;
 }
 
 strong {
@@ -157,4 +159,21 @@ strong {
         font-size: 15px;
         flex-direction: row;
     }
+}
+
+/* Animações */
+
+.botao-conta:hover {
+    transform: translateY(-3px);
+    background-color: #1e6cff;
+    cursor: pointer;
+}
+
+.botao-conta:active {
+    transform: scale(0.9);
+}
+
+.botao-google:hover {
+    cursor: pointer;
+    background-color: #fdfeff;
 }
