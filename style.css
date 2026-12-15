@@ -1,0 +1,140 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#1c2638,#0358f7);
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+section {
+    background-color: #ffffff;
+    border: 1px solid #565a61;
+    border-radius: 16px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 5px 5px 20px #000000;
+    animation: aparecer 0,7s ease;
+}
+
+.logo {
+    background-color: #000000;
+    color: #ffffff;
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 20px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.sub-titulo {
+    display: flex;
+    justify-content: center;
+    color: #5a5a5a;
+    margin-bottom: 20px;
+}
+
+.input-caixa {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 5px;
+}
+
+.caixa {
+    padding: 10px;
+    margin: 0px 0px;
+    border-radius: 10px;
+    border: none;
+    border: 1px solid #000000;
+}
+
+.opcao {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    color: #5a5a5a;
+}
+
+
+.check {
+    accent-color: #0d9700;
+}
+
+.botao-conta {
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0px;
+    border: none;
+    background-color: #0358f7;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.divisao {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.divisao::before, 
+.divisao::after {
+    content: "";
+    margin: 16px 0px;
+    flex: 1;
+    height: 1px;
+    background: #5e6f86;
+}
+
+.botao-google {
+    display: flex;
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: #f0f1f3;
+    border-radius: 10px;
+    border: none;
+    border: 1px solid #949494;
+}
+
+strong {
+    font-size: 20px;
+    background: linear-gradient(90deg,#ff0000,#fbff00,#00ff15,#015aff);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.Footer-final {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 10px;
+}
