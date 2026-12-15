@@ -138,3 +138,11 @@ strong {
     margin-top: 10px;
     gap: 10px;
 }
+
+/* Resposividade */
+
+@media(max-width:600px) {
+    .opcao {
+        display: inline;
+    }
+}
