@@ -144,5 +144,6 @@ strong {
 @media(max-width:600px) {
     .opcao {
         display: inline;
+        width: 5000px;
     }
 }
