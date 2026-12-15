@@ -144,6 +144,17 @@ strong {
 @media(max-width:600px) {
     .opcao {
         margin-top: 15px; 
-        min-width: 500px;
+        display: flex;
+        font-size: 15px;
+        flex-direction: row;
+    }
+}
+
+@media(max-width:600px) {
+    .Footer-final {
+        margin-top: 15px; 
+        display: flex;
+        font-size: 15px;
+        flex-direction: row;
     }
 }
